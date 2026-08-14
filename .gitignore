@@ -1,0 +1,6 @@
+# 依赖（由 dsh profile 的 node_modules 提供，不入库）
+node_modules/
+# 离线验证脚本的隔离测试目录
+.test-home/
+# 日志
+*.log
