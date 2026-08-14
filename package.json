@@ -1,8 +1,12 @@
 {
   "name": "dsh-note-sidebar",
   "version": "0.1.0",
-  "description": "笔记侧边栏：快速记录关键对话内容，侧边栏浮层管理笔记，并可启动一个只做整理的最小 agent 会话（并排浮层内对话）。",
+  "description": "笔记侧边栏：快速记录关键对话内容，侧边栏浮层管理笔记，保存时可选整理方向，受限子代理提炼核心内容。",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liliuCourier/dsh-note-sidebar.git"
+  },
   "type": "module",
   "main": "lib/index.js",
   "exports": {
